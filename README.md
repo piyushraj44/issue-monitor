@@ -13,6 +13,7 @@ Sends a Telegram message when a new issue is opened in any repo listed in
 | `discovery.py` | Phase 3: finds similar issues in "neighbour" repos and sends a digest. Neighbours are re-searched for 12 watched repos per run (each repo about weekly), so runs stay short with ~200 repos. |
 | `.github/workflows/discovery.yml` | Runs `discovery.py` twice an hour. State lives on the `discovery-state` branch. |
 | `tests/test_monitor.py` | Tests with fake data (no tokens needed). |
+| `tests/test_discovery.py` | Tests for `discovery.py`, also with fake data. |
 | `state.json` | Created at runtime: newest issue number seen per repo. Lives on the `state` branch in the cloud. |
 
 ## Run locally
