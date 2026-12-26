@@ -1,0 +1,606 @@
+{
+  "alerts_since_heartbeat": 171,
+  "last_heartbeat": "2026-12-26",
+  "repos": {
+    "AOSSIE-Org/OpenVerifiableLLM": {
+      "last_seen": 519
+    },
+    "AOSSIE-Org/PictoPy": {
+      "last_seen": 1947
+    },
+    "GraphiteEditor/Graphite": {
+      "last_seen": 5243
+    },
+    "JuliaGPU/AMDGPU.jl": {
+      "last_seen": 1303
+    },
+    "JuliaGPU/CUDA.jl": {
+      "last_seen": 3761
+    },
+    "JuliaGPU/GPUArrays.jl": {
+      "last_seen": 921
+    },
+    "JuliaGPU/KernelAbstractions.jl": {
+      "last_seen": 1026
+    },
+    "MDAnalysis/mdanalysis": {
+      "last_seen": 5643
+    },
+    "ML4SCI/DeepLense": {
+      "last_seen": 327
+    },
+    "ML4SCI/DeepLense-AI-Scientist": {
+      "last_seen": 1009
+    },
+    "NVIDIA-NeMo/Speech": {
+      "last_seen": 16908
+    },
+    "NVIDIA/TensorRT-LLM": {
+      "last_seen": 24712
+    },
+    "NVIDIA/cudf": {
+      "last_seen": 26449
+    },
+    "NVIDIA/earth2studio": {
+      "last_seen": 1549
+    },
+    "NVIDIA/gpu-operator": {
+      "last_seen": 3394
+    },
+    "NVIDIA/physicsnemo": {
+      "last_seen": 2503
+    },
+    "NVIDIA/warp": {
+      "last_seen": 2684
+    },
+    "Netflix/metaflow": {
+      "last_seen": 3588
+    },
+    "OSGeo/grass": {
+      "last_seen": 8553
+    },
+    "OWASP/Nest": {
+      "last_seen": 6392
+    },
+    "OWASP/OpenCRE": {
+      "last_seen": 1302
+    },
+    "OpenMS/OpenMS": {
+      "last_seen": 11342
+    },
+    "PrefectHQ/prefect": {
+      "last_seen": 24637
+    },
+    "RocketChat/Rocket.Chat": {
+      "last_seen": 44860
+    },
+    "SciML/ModelingToolkit.jl": {
+      "last_seen": 5625
+    },
+    "SciML/OrdinaryDiffEq.jl": {
+      "last_seen": 5497
+    },
+    "TuringLang/Turing.jl": {
+      "last_seen": 2935
+    },
+    "aces/cbrain": {
+      "last_seen": 1732
+    },
+    "agentgateway/agentgateway": {
+      "last_seen": 5124
+    },
+    "aiidateam/aiida-core": {
+      "last_seen": 7880
+    },
+    "angular/angular": {
+      "last_seen": 72714
+    },
+    "anthropics/anthropic-sdk-python": {
+      "last_seen": 2207
+    },
+    "apache/airavata": {
+      "last_seen": 837
+    },
+    "apache/airflow": {
+      "last_seen": 79894
+    },
+    "apache/beam": {
+      "last_seen": 42529
+    },
+    "apache/cloudstack": {
+      "last_seen": 15139
+    },
+    "apache/fluss": {
+      "last_seen": 5807
+    },
+    "apache/hugegraph": {
+      "last_seen": 3585
+    },
+    "apache/iceberg": {
+      "last_seen": 19701
+    },
+    "apache/incubator-seata-go": {
+      "last_seen": 1283
+    },
+    "apache/mahout": {
+      "last_seen": 1634
+    },
+    "apache/skywalking": {
+      "last_seen": 14450
+    },
+    "apache/superset": {
+      "last_seen": 48721
+    },
+    "apache/tvm": {
+      "last_seen": 21328
+    },
+    "apache/wayang": {
+      "last_seen": 941
+    },
+    "arviz-devs/arviz": {
+      "last_seen": 2650
+    },
+    "astropy/astropy": {
+      "last_seen": 21170
+    },
+    "aws/aws-cdk": {
+      "last_seen": 40261
+    },
+    "aws/sagemaker-python-sdk": {
+      "last_seen": 6695
+    },
+    "awslabs/mcp": {
+      "last_seen": 5406
+    },
+    "backstage/backstage": {
+      "last_seen": 37893
+    },
+    "boa-dev/boa": {
+      "last_seen": 5831
+    },
+    "brian-team/brian2": {
+      "last_seen": 1998
+    },
+    "c2siorg/imagelab": {
+      "last_seen": 794
+    },
+    "ceph/ceph-csi": {
+      "last_seen": 6890
+    },
+    "checkpoint-restore/criu": {
+      "last_seen": 3582
+    },
+    "cloudflare/workers-sdk": {
+      "last_seen": 17874
+    },
+    "conda/rattler": {
+      "last_seen": 3447
+    },
+    "dapr/dapr": {
+      "last_seen": 11401
+    },
+    "dbpedia/databus-python-client": {
+      "last_seen": 184
+    },
+    "debezium/dbz": {
+      "last_seen": 3381
+    },
+    "deepchem/deepchem": {
+      "last_seen": 5374
+    },
+    "dipy/dipy": {
+      "last_seen": 4394
+    },
+    "eclipse-theia/theia": {
+      "last_seen": 18679
+    },
+    "envoyproxy/envoy": {
+      "last_seen": 50465
+    },
+    "etcd-io/etcd": {
+      "last_seen": 23212
+    },
+    "excalidraw/excalidraw": {
+      "last_seen": 13143
+    },
+    "facebookresearch/faiss": {
+      "last_seen": 6179
+    },
+    "fossasia/eventyay": {
+      "last_seen": 9006
+    },
+    "fossasia/eventyay-exhibition": {
+      "last_seen": 490
+    },
+    "fossasia/visdom": {
+      "last_seen": 2447
+    },
+    "fossasia/voxbento": {
+      "last_seen": 1705
+    },
+    "fury-gl/fury": {
+      "last_seen": 1495
+    },
+    "gammapy/gammapy": {
+      "last_seen": 7205
+    },
+    "ggml-org/llama.cpp": {
+      "last_seen": 35962
+    },
+    "google-ai-edge/mediapipe": {
+      "last_seen": 6450
+    },
+    "google-deepmind/mujoco": {
+      "last_seen": 4242
+    },
+    "google-gemini/gemini-cli": {
+      "last_seen": 31075
+    },
+    "google/adk-python": {
+      "last_seen": 8979
+    },
+    "gvisor/gvisor": {
+      "last_seen": 19010
+    },
+    "hashicorp/terraform": {
+      "last_seen": 39649
+    },
+    "hermetoproject/hermeto": {
+      "last_seen": 1907
+    },
+    "holoviz/holoviews": {
+      "last_seen": 7191
+    },
+    "holoviz/panel": {
+      "last_seen": 9504
+    },
+    "huggingface/datasets": {
+      "last_seen": 9408
+    },
+    "huggingface/diffusers": {
+      "last_seen": 15733
+    },
+    "huggingface/lerobot": {
+      "last_seen": 5880
+    },
+    "huggingface/optimum": {
+      "last_seen": 2563
+    },
+    "huggingface/peft": {
+      "last_seen": 4394
+    },
+    "huggingface/smolagents": {
+      "last_seen": 3614
+    },
+    "huggingface/transformers": {
+      "last_seen": 52414
+    },
+    "huggingface/transformers.js": {
+      "last_seen": 2026
+    },
+    "huggingface/trl": {
+      "last_seen": 9239
+    },
+    "immich-app/immich": {
+      "last_seen": 34545
+    },
+    "intelowlproject/IntelOwl": {
+      "last_seen": 4293
+    },
+    "internetarchive/openlibrary": {
+      "last_seen": 15532
+    },
+    "isaac-sim/IsaacLab": {
+      "last_seen": 9933
+    },
+    "istio/istio": {
+      "last_seen": 63604
+    },
+    "jax-ml/jax": {
+      "last_seen": 43768
+    },
+    "jenkinsci/jenkins": {
+      "last_seen": 28275
+    },
+    "jitsi/jitsi-meet": {
+      "last_seen": 19048
+    },
+    "jonescompneurolab/hnn-core": {
+      "last_seen": 1445
+    },
+    "joomla/joomla-cms": {
+      "last_seen": 49252
+    },
+    "keras-team/keras": {
+      "last_seen": 24778
+    },
+    "kgateway-dev/kgateway": {
+      "last_seen": 15351
+    },
+    "konflux-ci/konflux-ci": {
+      "last_seen": 10803
+    },
+    "kornia/kornia": {
+      "last_seen": 7175
+    },
+    "kornia/kornia-rs": {
+      "last_seen": 2001
+    },
+    "kptdev/kpt": {
+      "last_seen": 4944
+    },
+    "kubeflow/docs-agent": {
+      "last_seen": 423
+    },
+    "kubeflow/hub": {
+      "last_seen": 3648
+    },
+    "kubeflow/kale": {
+      "last_seen": 1113
+    },
+    "kubeflow/katib": {
+      "last_seen": 2799
+    },
+    "kubeflow/pipelines": {
+      "last_seen": 16785
+    },
+    "kubeflow/sdk": {
+      "last_seen": 1189
+    },
+    "kubeflow/spark-operator": {
+      "last_seen": 3409
+    },
+    "kubeflow/trainer": {
+      "last_seen": 4826
+    },
+    "kubernetes/kubernetes": {
+      "last_seen": 145387
+    },
+    "kubernetes/minikube": {
+      "last_seen": 24342
+    },
+    "kubevirt/kubevirt": {
+      "last_seen": 20621
+    },
+    "langchain-ai/langchain": {
+      "last_seen": 42658
+    },
+    "langfuse/langfuse": {
+      "last_seen": 22967
+    },
+    "laurent22/joplin": {
+      "last_seen": 17445
+    },
+    "learning-unlimited/ESP-Website": {
+      "last_seen": 6421
+    },
+    "learningequality/kolibri": {
+      "last_seen": 16473
+    },
+    "learningequality/studio": {
+      "last_seen": 6568
+    },
+    "maplibre/martin": {
+      "last_seen": 4195
+    },
+    "matplotlib/matplotlib": {
+      "last_seen": 32861
+    },
+    "mesa/mesa": {
+      "last_seen": 5198
+    },
+    "meta/docusaurus": {
+      "last_seen": 13334
+    },
+    "meta/lexical": {
+      "last_seen": 10219
+    },
+    "metacall/core": {
+      "last_seen": 1052
+    },
+    "microsoft/agent-framework": {
+      "last_seen": 10886
+    },
+    "microsoft/autogen": {
+      "last_seen": 8498
+    },
+    "microsoft/onnxruntime": {
+      "last_seen": 34943
+    },
+    "microsoft/playwright": {
+      "last_seen": 45021
+    },
+    "microsoft/semantic-kernel": {
+      "last_seen": 15129
+    },
+    "ml-explore/mlx": {
+      "last_seen": 5272
+    },
+    "mlflow/mlflow": {
+      "last_seen": 29522
+    },
+    "mllam/neural-lam": {
+      "last_seen": 960
+    },
+    "mne-tools/mne-python": {
+      "last_seen": 14789
+    },
+    "modelcontextprotocol/python-sdk": {
+      "last_seen": 4237
+    },
+    "modelcontextprotocol/typescript-sdk": {
+      "last_seen": 3440
+    },
+    "neutralinojs/neutralinojs": {
+      "last_seen": 1902
+    },
+    "ollama/ollama": {
+      "last_seen": 20928
+    },
+    "open-edge-platform/geti": {
+      "last_seen": 8183
+    },
+    "openai/openai-agents-js": {
+      "last_seen": 3150
+    },
+    "openai/openai-agents-python": {
+      "last_seen": 7028
+    },
+    "openai/openai-node": {
+      "last_seen": 3367
+    },
+    "openai/openai-python": {
+      "last_seen": 4542
+    },
+    "openml/openml-python": {
+      "last_seen": 1801
+    },
+    "openstreetmap/iD": {
+      "last_seen": 13463
+    },
+    "openvinotoolkit/model_server": {
+      "last_seen": 4952
+    },
+    "openvinotoolkit/nncf": {
+      "last_seen": 4384
+    },
+    "openvinotoolkit/openvino": {
+      "last_seen": 41637
+    },
+    "openvinotoolkit/openvino.genai": {
+      "last_seen": 5500
+    },
+    "oppia/oppia": {
+      "last_seen": 28955
+    },
+    "osm-search/Nominatim": {
+      "last_seen": 4270
+    },
+    "owtf/owtf": {
+      "last_seen": 1571
+    },
+    "pgmpy/pgmpy": {
+      "last_seen": 3810
+    },
+    "predictive-clinical-neuroscience/PCNtoolkit": {
+      "last_seen": 710
+    },
+    "prefix-dev/pixi": {
+      "last_seen": 7746
+    },
+    "prefix-dev/rattler-build": {
+      "last_seen": 3048
+    },
+    "probabl-ai/skore": {
+      "last_seen": 3419
+    },
+    "processing/p5.js": {
+      "last_seen": 9524
+    },
+    "processing/p5.js-web-editor": {
+      "last_seen": 4504
+    },
+    "prometheus/prometheus": {
+      "last_seen": 21035
+    },
+    "pvlib/pvlib-python": {
+      "last_seen": 3060
+    },
+    "pymc-devs/pymc": {
+      "last_seen": 8757
+    },
+    "pymc-devs/pytensor": {
+      "last_seen": 2852
+    },
+    "pytorch/vision": {
+      "last_seen": 9804
+    },
+    "qutip/qutip": {
+      "last_seen": 3226
+    },
+    "ray-project/ray": {
+      "last_seen": 69414
+    },
+    "react/react": {
+      "last_seen": 38943
+    },
+    "root-project/root": {
+      "last_seen": 24833
+    },
+    "sagemath/sage": {
+      "last_seen": 43435
+    },
+    "sbi-dev/sbi": {
+      "last_seen": 2484
+    },
+    "scikit-bio/scikit-bio": {
+      "last_seen": 2817
+    },
+    "scikit-learn/scikit-learn": {
+      "last_seen": 35857
+    },
+    "scipy/scipy": {
+      "last_seen": 27396
+    },
+    "shap/shap": {
+      "last_seen": 5465
+    },
+    "skrub-data/skrub": {
+      "last_seen": 2507
+    },
+    "sktime/pytorch-forecasting": {
+      "last_seen": 2649
+    },
+    "sktime/sktime": {
+      "last_seen": 12552
+    },
+    "stdlib-js/stdlib": {
+      "last_seen": 17941
+    },
+    "su2code/SU2": {
+      "last_seen": 3132
+    },
+    "sunpy/sunpy": {
+      "last_seen": 9013
+    },
+    "supabase/supabase": {
+      "last_seen": 55882
+    },
+    "sympy/sympy": {
+      "last_seen": 31987
+    },
+    "tensorflow/tensorflow": {
+      "last_seen": 131707
+    },
+    "triton-inference-server/server": {
+      "last_seen": 9152
+    },
+    "unikraft/unikraft": {
+      "last_seen": 2064
+    },
+    "uyuni-project/uyuni": {
+      "last_seen": 13292
+    },
+    "vercel/ai": {
+      "last_seen": 26820
+    },
+    "vercel/next.js": {
+      "last_seen": 103907
+    },
+    "vgvassilev/clad": {
+      "last_seen": 2690
+    },
+    "wagtail/wagtail": {
+      "last_seen": 14919
+    },
+    "webpack/webpack": {
+      "last_seen": 24544
+    },
+    "weecology/DeepForest": {
+      "last_seen": 1552
+    },
+    "zulip/zulip": {
+      "last_seen": 41156
+    }
+  }
+}
